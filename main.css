@@ -1,0 +1,21 @@
+header{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+}
+body{
+    background-color: rgb(53, 8, 53);
+}
+.coluna{
+    max-width: 400px;
+}
+.card{
+    max-width: 100%;
+    border-radius: 5px;
+}
+.card h5{
+    color: #fff;
+}
+.card img{
+    height: 200px;
+    width: 100%;
+}
